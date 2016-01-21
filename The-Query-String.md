@@ -3,7 +3,8 @@ Express gives you access to any data that comes in through the query string in t
 The URL `mysite.com/info/person?city=Brooklyn&name=Jim&school=NYU` would provide the variables `city`,`name`, and `school` as `request.query.city`, `request.query.name`, and `request.query.school`.
 
 ```javascript
-app.get('/', function(req, res){
+// url is http://yourdomain/profile?id=485 (for example)
+app.get('/profile', function(req, res){
   res.send('id: ' + req.query.id);
 });
 ```
