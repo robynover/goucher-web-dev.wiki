@@ -12,20 +12,28 @@ When a form is submitted using the GET method, the browser goes to the URL set i
 
 Since a GET request to a form creates a query string, the method for accessing the data in Express is exactly the same as with any query string:
 
-// url is http://yourdomain/somescript?name=Jane&city=Brooklyn&submit=Submit (for example)
-app.get('/profile', function(req, res){
+```javascript
+// url is http://yourdomain/something?name=Jane&city=Brooklyn&submit=Submit (for example)
+app.get('/something', function(req, res){
     var message = "Meet " + req.query.name + " from " + req.query.city
     res.send('id: ' + req.query.id);
 });
 ``` 
 
 ### POST
-If we change the form "method" to "POST" the content is sent in a manner that we can't see in the URL. You would use this method for information that shouldn't be submitted more than once (such as entering a comment) or that shouldn't be visible in the URL, like a password. The POST method is more common than GET for use in forms.
+If we change the form "method" to "POST" the content is sent in a manner that we can't see in the URL. You would use this method for information that shouldn't be submitted more than once (such as entering a comment) or that shouldn't be visible in the URL, like a password. The POST method is more common than GET for use in forms. 
 
 ```html
-<form method="POST" action="/somescript">
-	<input type="text" name="name" value="Your Name">
-	<input type="text" name="city" value="Your City">
-	<input type="submit" name="submit" value="Submit">
+<form method="POST" action="/process">
+    <input type="text" name="name" value="Your Name">
+    <input type="text" name="city" value="Your City">
+    <input type="submit" name="submit" value="Submit">
 </form>
+```
+In Express, **instead of using app.get(), we'll use app.post()**, because we're now sending data with a different http method.
+
+```javascript
+app.post('/process', function(req, res){
+    res.send('City: ' + req.body.city); 
+});
 ```
