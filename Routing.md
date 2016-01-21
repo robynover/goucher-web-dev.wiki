@@ -31,7 +31,7 @@ Each function called in `.get()` takes a `request` and `response` parameter, oft
 The exciting part comes when the route handler can take in additional information and give a customized response based on that information. Define a variable in a route by using a colon (`:`) in front of the variable name. Then retrieve the value of the variable from the request object using `request.params.VARIABLE_NAME`.
 
 ```javascript
-// url is http://yourdomain/profile/jack or // url is http://yourdomain/profile/jill, etc.
+// url is http://yourdomain/profile/jack or http://yourdomain/profile/jill, etc.
 app.get('/profile/:username',function(req,res){
     response.type('text/plain');
     response.send("All about " + request.params.username);
