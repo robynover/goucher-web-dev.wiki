@@ -1,11 +1,11 @@
 In Express, we can set up the URLs our application will use. This is called _routing_. Set the name of the URL, or _route_, and then the name of a function to run when that URL is visited.
 
 ```javascript
-route('/one',function(request,response){
+app.get('/one',function(request,response){
     response.type('text/plain');
     response.send('One');
 });
-route('/two',function(request,response){
+app.get('/two',function(request,response){
     response.type('text/plain');
     var sum = 1 + 1;
     response.send('One plus one is ' + sum);
@@ -17,7 +17,19 @@ The content we output is dynamic, as you can see in the route for "/two", where 
 
 Sometimes we may need to send a static file, for example, an HTML file that we don't expect to change.
 ```javascript
-route('/about',function(request,response){
+app.get('/about',function(request,response){
     response.sendFile('./about.html');
 }
 ```
+
+Each function called in `.get()` takes a `request` and `response` parameter, often abbreviated to `req` and `res`, which contain information about the user's request and lets you respond to the request.
+
+The exciting part comes when the route handler can take in additional information and give a customized response based on that information. Define a variable in a route by using a colon (`:`) in front of the variable name. Then retrieve the value of the variable from the request object using `request.params.VARIABLE_NAME`.
+
+```javascript
+app.get('/profile/:username',function(req,res){
+    response.type('text/plain');
+    response.send("All about " + request.params.username);
+});
+```
+
