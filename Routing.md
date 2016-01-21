@@ -6,7 +6,8 @@ app.get('/one',function(request,response){
     response.type('text/plain');
     response.send('One');
 });
-// url is http://yourdomain/one
+
+// url is http://yourdomain/two
 app.get('/two',function(request,response){
     response.type('text/plain');
     var sum = 1 + 1;
@@ -19,6 +20,7 @@ The content we output is dynamic, as you can see in the route for "/two", where 
 
 Sometimes we may need to send a static file, for example, an HTML file that we don't expect to change.
 ```javascript
+// url is http://yourdomain/about
 app.get('/about',function(request,response){
     response.sendFile('./about.html');
 }
