@@ -1,4 +1,4 @@
-In Express, we can set up the URLs our application will use. This is called _routing_. Set the name of the URL, or _route_, and then the name of a function to run when that URL is visited.
+In Express, we can set up the URLs our application will use. This is called _routing_. Set the name of the URL, or _route_, and then define a function to run when that URL is visited.
 
 ```javascript
 // url is http://yourdomain/one
