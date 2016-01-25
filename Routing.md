@@ -33,8 +33,7 @@ The exciting part comes when the route handler can take in additional informatio
 ```javascript
 // url is http://yourdomain/profile/jack or http://yourdomain/profile/jill, etc.
 app.get('/profile/:username',function(req,res){
-    response.type('text/plain');
-    response.send("All about " + request.params.username);
+    res.send("All about " + request.params.username);
 });
 ```
 
