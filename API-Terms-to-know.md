@@ -30,4 +30,4 @@ For example, in the URL `https://api.tumblr.com/v2/tagged?tag=kittens&api_key=22
 For example, Tumblr's API Documentation is here: https://www.tumblr.com/docs/en/api/v2
 
 
-**Parse** - To analyze;  to study something by looking at its parts closely. -Miriam Webster Dictionary
+**Parse** - To analyze;  to study something by looking at its parts closely. _-Merriam Webster Dictionary_
