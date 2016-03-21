@@ -1,3 +1,5 @@
+**API** - A way for computers to send data to each other. A way for you, as a programmer, to access data from services you want to use in your website, like Twitter, Tumblr, or YouTube. _Technically_, it stands for *A*pplication *P*rogramming *I*nterface, which basically means that a service, or _Application_ can set up standards for interacting, or _Interfacing_ with its information. The APIs we'll be using will all specify a URL to use that will allow us to retrieve the information we need. For a succinct, 3-minute explanation of APIs, see [this YouTube video](https://www.youtube.com/watch?v=s7wmiS2mSXY).
+
 **API Key** - a long series of letters and numbers that a service gives you to identify yourself when you use their API. 
 
 For example, It might look something like this: `9FclwlYIt0RLk9yicQzFMiNkzLjhrdLn2PkWIPw5x51a`
