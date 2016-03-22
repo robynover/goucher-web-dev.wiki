@@ -33,4 +33,4 @@ For example, Tumblr's API Documentation is here: https://www.tumblr.com/docs/en/
 **Parse** - To analyze;  to study something by looking at its parts closely. _-Merriam Webster Dictionary_
 
 
-**JSON** - A way of formatting text that's easy for computers to process. JSON stands for **J**ava**S**cript **O**bject **N**otation because the formatting almost identical to the way objects are formatted in Javascript.
+**JSON** - A way of formatting text that's easy for computers to process. JSON stands for **J**ava**S**cript **O**bject **N**otation -- its formatting is almost identical to the way objects are formatted in Javascript.
