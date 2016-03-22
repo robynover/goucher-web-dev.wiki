@@ -11,7 +11,7 @@ For example, It might look something like this: `9FclwlYIt0RLk9yicQzFMiNkzLjhrdL
 
 
 
-**API end-point** - The part of a URL that determines what piece of information the API will provide
+**API end-point** - The part of a URL that determines what type of information the API will provide
 
 Example: In this URL, `https://api.tumblr.com/v2/tagged?tag=kittens&api_key=22fuiKNFp9`, the end point is "tagged"
 
