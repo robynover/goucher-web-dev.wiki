@@ -1,4 +1,4 @@
-**API** - A way for computers to send data to each other. A way for you, as a programmer, to access data from services you want to use in your website, like Twitter, Tumblr, or YouTube. _Technically_, it stands for *A*pplication *P*rogramming *I*nterface, which basically means that a service, or _Application_ can set up standards for interacting, or _Interfacing_ with its information. The APIs we'll be using will all specify a URL to use that will allow us to retrieve the information we need. For a succinct, 3-minute explanation of APIs, see [this YouTube video](https://www.youtube.com/watch?v=s7wmiS2mSXY).
+**API** - A way for computers to send data to each other. A way for you, as a programmer, to access data from services you want to use in your website, like Twitter, Tumblr, or YouTube. _Technically_, it stands for **A**pplication **P**rogramming **I**nterface, which basically means that a service, or _Application_ can set up standards for interacting, or _Interfacing_ with its information. The APIs we'll be using will all specify a URL to use that will allow us to retrieve the information we need. For a succinct, 3-minute explanation of APIs, see [this YouTube video](https://www.youtube.com/watch?v=s7wmiS2mSXY).
 
 **URI (aka URL)** - The web address you go to to access an API
 
@@ -31,3 +31,6 @@ For example, Tumblr's API Documentation is here: https://www.tumblr.com/docs/en/
 
 
 **Parse** - To analyze;  to study something by looking at its parts closely. _-Merriam Webster Dictionary_
+
+
+**JSON** - A way of formatting text that's easy for computers to process. JSON stands for **J**ava**S**cript **O**bject **N**otation because the formatting almost identical to the way objects are formatted in Javascript.
