@@ -35,3 +35,4 @@ app.get('/profile/:username',function(req,res){
 });
 ```
 
+The example above will return "All about jack" when the URL is `http://yourdomain/profile/jack` and "All about jill" when the URL is `http://yourdomain/profile/jill`.
