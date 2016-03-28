@@ -3,13 +3,11 @@ In Express, we can set up the URLs our application will use. This is called _rou
 ```javascript
 // url is http://yourdomain/one
 app.get('/one',function(request,response){
-    response.type('text/plain');
     response.send('One');
 });
 
 // url is http://yourdomain/two
 app.get('/two',function(request,response){
-    response.type('text/plain');
     var sum = 1 + 1;
     response.send('One plus one is ' + sum);
 });
