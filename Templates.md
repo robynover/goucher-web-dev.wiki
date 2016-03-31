@@ -1,4 +1,4 @@
-When you want to create an HTML page once and use it as template for different pieces of data, as in the user profile example above, Express provides the `render()` function. We'll be using a templating language called [Handlebars](http://handlebarsjs.com/). 
+When you want to create an HTML page once and use it as template for different pieces of data, Express provides the `render()` function. We'll be using a templating language called [Handlebars](http://handlebarsjs.com/). 
 
 The `render()` function takes two parameters: the name of the template, and an object containing the data that will go into the template.
 
