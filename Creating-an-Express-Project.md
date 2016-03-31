@@ -53,3 +53,10 @@ node app.js
 If you have no errors, you should see a message that says `Listening on port 3000!`. Open a browser window and enter `localhost:3000` in the address bar. You should see the message you output for the "/" route. If you're following this example, it will be "Hello World".
 
 If you created additional routes, like the "blog" route in my example above, test those out too. Go to `localhost:3000/blog`.
+
+### Putting it online
+When you're ready to put your project online, upload all your files -- your javascript file, and also package.json and the node_modules folder -- to Digital Ocean via FTP using Cyberduck. 
+
+In Terminal, log in to Digital Ocean using `ssh`. You'll type: `ssh root@123.45.678` -- except with your IP address instead of 123.45.678. You'll be prompted for your password. Note that when you enter your password here, you won't see your typing. 
+
+When you're logged into Digital Ocean, navigate to the folder where you upload your files. Remember, you can use `ls` to list the files in the directory you're in and `cd NAMEOFDIRECTORY` to change directory (where NAMEOFDIRECTORY is the name of the directory you want to go to).
