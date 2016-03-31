@@ -13,7 +13,7 @@ app.get("/",function(req,res){
         date: "November 24, 2014",
         articleText: "Donec diam nibh, imperdiet ac lacus sit amet, accumsan tincidunt urna."
     }
-    req.render("page",mydata);
+    res.render("page",mydata);
 });
 ```
 
