@@ -1,4 +1,6 @@
-In Terminal, navigate to the folder where you want your project to reside. Use `cd` to change directory until you are inside the directory you want.
+Create an empty folder that will contain your project. 
+
+Open Terminal and navigate to your folder. Use `cd` to change directory until you are inside the directory you want.
 
 Initialize the Node project:
    
