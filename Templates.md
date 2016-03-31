@@ -1,3 +1,7 @@
+## Why Use Templates
+Often a site will have many different pages that all share the same basic layout but have different content. For example, all the pages in your site might have the same header at the top and footer at the bottom. If you did everything by hand, you'd have to update *all* of the pages if you ever made a change to the header or the footer, and once you have more than just a few pages, that can make your site hard to manage. That's where templates come in. A template serves as the frame of a page, and leaves areas for the content, which will be different on different pages.
+
+## Handlebars
 When you want to create an HTML page once and use it as template for different pieces of data, Express provides the `render()` function. We'll be using a templating language called [Handlebars](http://handlebarsjs.com/). 
 
 The `render()` function takes two parameters: the name of the template, and an object containing the data that will go into the template.
