@@ -69,4 +69,4 @@ node app.js
 
 Check and make sure it's working. Go to your IP address in a browser, making sure to add the port number. For example, if your code uses port `3000` and your IP address is `12.345.67.89`, you'd go to `12.345.67.89:3000` in the browser.
 
-See [this page](https://github.com/robynover/goucher-web-dev/wiki/Running-Node-Scripts#keep-it-running) for how to keep your script running even after you log out of Digital Ocean or close Terminal. 
+See [Keep It Running](https://github.com/robynover/goucher-web-dev/wiki/Running-Node-Scripts#keep-it-running) for how to keep your script running even after you log out of Digital Ocean or close Terminal. 
