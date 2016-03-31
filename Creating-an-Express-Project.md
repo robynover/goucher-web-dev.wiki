@@ -45,3 +45,9 @@ app.get('/blog',function(request,response){
 	response.send('This is my blog');
 });
 ```
+Save your `app.js` file (or whatever you chose to call it) and go back to Terminal. Navigate to the folder where your file resides. Start the server by typing:
+
+```
+node app.js
+```
+If you have no errors, you should see a message that says `Listening on port 3000!`. Open a browser window and enter `localhost:3000` in the address bar. You should see the message you output for the "/" route. If you're following this example, it will be "Hello World".
