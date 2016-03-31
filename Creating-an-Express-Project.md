@@ -1,0 +1,45 @@
+In Terminal, navigate to the folder where you want your project to reside.
+
+Initialize the Node project:
+   
+      npm init
+
+You will be asked a series of questions. Hit Enter after each one to accept the defaults.
+
+Install Express:
+
+     npm install --save express
+
+Create a javascript file and save it in your project folder. Call the file whatever you like; `app.js` and `index.js` are common. In your new file, there are a few basics that almost all express projects will need:
+
+```javascript
+// bring in the Express module
+var express = require('express');
+// create a new instance of express
+var app = express();
+
+// ** Routes ** //
+// routes will go here
+
+// Start the server. Listen for traffic on port 3000
+app.listen(3000, function () {
+	// Print out a message to the console
+  	console.log('Listening on port 3000!');
+});
+
+``` 
+This code will function, but won't be of use to us until we add in some routes. Under the `// ** Routes ** //` comment, create your first route:
+
+```javascript
+// Set up the home page 
+app.get('/',function(request,response){
+	// respond with "Hello world"
+	response.send('Hello world');
+});
+```
+Now customize and create some routes of your own. Another example route:
+```javascript
+app.get('/blog',function(request,response){
+	response.send('This is my blog');
+});
+```
