@@ -1,4 +1,4 @@
-## Running Your Code
+## Deploying to Digital Ocean
 When you're ready to put your project online, connect to Digital Ocean using FTP, and upload your code -- don't forget to include the `node_modules` folder and the `package.json` file. 
 
 It's a good idea to put each project in a new folder, since all your projects will have some files and folders with the same name. You can create a new folder in Cyberduck by going to File > New Folder in the menu bar.
