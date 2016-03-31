@@ -60,3 +60,13 @@ When you're ready to put your project online, upload all your files -- your java
 In Terminal, log in to Digital Ocean using `ssh`. You'll type: `ssh root@123.45.678` -- except with your IP address instead of 123.45.678. You'll be prompted for your password. Note that when you enter your password here, you won't see your typing. 
 
 When you're logged into Digital Ocean, navigate to the folder where you upload your files. Remember, you can use `ls` to list the files in the directory you're in and `cd NAMEOFDIRECTORY` to change directory (where NAMEOFDIRECTORY is the name of the directory you want to go to).
+
+Now you're ready to run your script on Digital Ocean. Just like you did on your local computer, type:
+```
+node app.js
+```
+(Replacing "app.js" with the name of your script if you called it something different.)
+
+Check and make sure it's working. Go to your IP address in a browser, making sure to add the port number. For example, if your code uses port `3000` and your IP address is `12.345.67.89`, you'd go to `12.345.67.89:3000` in the browser.
+
+See [this page](https://github.com/robynover/goucher-web-dev/wiki/Running-Node-Scripts#keep-it-running) for how to keep your script running even after you log out of Digital Ocean or close Terminal. 
