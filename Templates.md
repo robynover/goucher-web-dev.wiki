@@ -4,7 +4,7 @@ Often a site will have many different pages that all share the same basic layout
 ## Handlebars
 When you want to create an HTML page once and use it as template for different pieces of data, Express provides the `render()` function. We'll be using a templating language called [Handlebars](http://handlebarsjs.com/). 
 
-The `render()` function takes two parameters: the name of the template, and an object containing the data that will go into the template.
+The `render()` function takes two parameters: the name of the template, and an (optional) object containing the data that will go into the template. 
 
 ```javascript
 app.get("/",function(req,res){
@@ -13,7 +13,7 @@ app.get("/",function(req,res){
         date: "November 24, 2014",
         articleText: "Donec diam nibh, imperdiet ac lacus sit amet, accumsan tincidunt urna."
     }
-    request.render("page",mydata);
+    req.render("page",mydata);
 });
 ```
 
