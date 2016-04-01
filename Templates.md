@@ -4,7 +4,7 @@ Often a site will have many different pages that all share the same basic layout
 ## Handlebars
 When you want to create an HTML page once and use it as template for different pieces of data, Express provides the `render()` function. We'll be using a templating language called [Handlebars](http://handlebarsjs.com/). 
 
-The `render()` function takes two parameters: the name of the template, and an (optional) object containing the data that will go into the template. 
+The `render()` function takes two parameters: the name of the template, and an object containing the data that will go into the template. 
 
 ```javascript
 app.get("/",function(req,res){
@@ -25,4 +25,11 @@ In the HTML template, create placeholders for the data, using the same names as 
 <h3>{{date}}</h3>
 <p>{{articleText}}</p>  
 
+```
+
+## Installing Handlebars for Express
+To install Handlebars for use in your Express project, go to your project folder in Terminal and install with npm:
+
+```
+npm install --save express-handlebars
 ```
