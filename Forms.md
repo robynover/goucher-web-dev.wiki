@@ -1,5 +1,5 @@
 ### GET
-Forms can be used to create query strings. When a form uses the **method** is `GET`, the content will show up in the URL submitted to the server. 
+Forms can be used to create query strings. When a form uses the **method** `GET`, the content will show up in the URL submitted to the server. 
 
 ```html
 <form method="GET" action="/somescript">
