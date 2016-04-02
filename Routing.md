@@ -26,6 +26,7 @@ app.get('/about',function(request,response){
 
 Each function called in `.get()` takes a `request` and `response` parameter, often abbreviated to `req` and `res`, which contain information about the user's request and lets you respond to the request.
 
+### Route Parameters
 The exciting part comes when the route handler can take in additional information and give a customized response based on that information. Define a variable in a route by using a colon (`:`) in front of the variable name. Then retrieve the value of the variable from the request object using `request.params.VARIABLE_NAME`.
 
 ```javascript
