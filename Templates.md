@@ -17,7 +17,9 @@ app.get("/",function(req,res){
 });
 ```
 
-In the HTML template, create placeholders for the data, using the same names as the properties of the object -- in this example, we have `title`, `date`, and `articleText`. So the HTML template might look like:
+The string "page" in the render function refers to the name of the template file. In this case, the file would be called `page.handlebars`. It will contain HTML and Handlebars' specially formatted template tags. 
+
+In the Handlebars template, create placeholders for the data (also known as template tags), using the same names as the property names of the data object -- in the example above, we have `title`, `date`, and `articleText`. So the Handlebars template might look like:
 
 ```html
 <h1>New York Daily News</h1>
